@@ -3,6 +3,7 @@
 | Épisode | Thème | Fichier |
 |---|---|---|
 | 1. « Ce n'est qu'un biberon… » | Se reprendre avec douceur (Proverbes 15:1) | `episode-01/episode-01-ce-nest-quun-biberon.mp4` |
+| 2. « J'avais quelque chose à te dire… » | S'écouter sans se renfermer (Jacques 1:19) | Script prêt, à générer : `episode-02/script.md` |
 
 ## Références à réutiliser dans chaque épisode
 
